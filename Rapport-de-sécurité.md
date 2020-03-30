@@ -1,1 +1,0 @@
-[Rapport de sécurité](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport_securite_groupe_7.pdf)
