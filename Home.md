@@ -3,9 +3,9 @@
 
 Nos rapports sont mis en google docs et peuvent etre suivi à tout moment en cliquant sur les liens suivants:
 <br> <br>
-[Le rapport client](https://docs.google.com/document/d/1o3WHj1NUyLo8G-Ps9ywpKtQTRw7SacDOb_cX9kWzwhQ/edit?usp=sharing) 
+[Le rapport client](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport_client_groupe_7.pdf) 
 <br>
-[Le rapport sécurité](https://docs.google.com/document/d/1DcOQuwduPrrxke5NpchiEEMkSsHcFiH_y7gZkwRnFuw/edit?usp=sharing) 
+[Le rapport sécurité](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport_securite_groupe_7.pdf) 
 <br>
-[Le rapport technique](https://docs.google.com/document/d/10DZVXccS_-nBYmM9bqkN2YvvGEQJ7d16gByc6p29x_8/edit?usp=sharing)
+[Le rapport technique](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport_technique_groupe_7.pdf)
 
