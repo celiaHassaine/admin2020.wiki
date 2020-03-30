@@ -9,3 +9,10 @@ Nos rapports sont mis en google docs et peuvent etre suivi à tout moment en cli
 <br>
 [Le rapport technique](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport_technique_groupe_7.pdf)
 
+## Schema logique
+
+![](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/Sch%C3%A9mas/Schema%20logique.png)
+
+## Schema prototype
+
+![](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/Sch%C3%A9mas/Schema%20prototype.png)
