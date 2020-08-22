@@ -10,3 +10,5 @@
 @TODO Procédure de validation de monitoring, repris du rapport technique
 ## Troubleshooting:
 @TODO Ou trouver l'information de troubleshhosting en cas de probleme (logs, etc)
+## Sécurité
+ - /etc/apache2/apache2.conf, ajout de trois ligne pour empêcher de dévoiler les informations du serveur en cas d'erreur 404
