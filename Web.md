@@ -11,7 +11,7 @@ Au niveau de la configuration, il faut éditer les fichiers dans le dossiers _/e
 ## Maintien:
 @TODO Expliquer comment le maintenir (ajout d'utilisteur, etc)
 ## S'assurer du bon fonctionnement:
-@TODO Procédure de validation de monitoring, repris du rapport technique
+Pour s'assurer du bon fonctionnement d'un serveur web, La solution la plus simple et de le tester directement sur la page d'un navigateur web: s'assurer que les bonnes pages soient disponible et que surtout des pages soient disponible, s'assurer que le site est bien en https grâce au certificat SSL que nous avons utilisé, s'assurer 
 ## Troubleshooting:
 @TODO Ou trouver l'information de troubleshhosting en cas de probleme (logs, etc)
 ## Sécurité
