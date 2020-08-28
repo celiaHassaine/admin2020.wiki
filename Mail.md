@@ -37,7 +37,7 @@ Pour le maintien du serveur mail, celui-ci propose plusieurs commandes de gestio
 > Pour vérifier les ports sur écoute: 
 * netstat -ntulp 
 ## Troubleshooting:
-> Pour les services Imap, pop3 et smtp, les messages de log et d'erreurs se trouvent dans:
+> Pour les services Imap et smtp, les messages de log et d'erreurs se trouvent dans:
 * /var/log/mail.log
 * /var/log/mail.err
 * /var/log/syslog
