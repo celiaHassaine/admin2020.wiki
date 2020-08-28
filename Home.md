@@ -3,7 +3,7 @@
 
 Nos rapports sont mis en google docs et peuvent etre suivi à tout moment en cliquant sur les liens suivants:
 <br> <br>
-[Le rapport client](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport_client_groupe_7.pdf) 
+[Le rapport client](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport%20client%202020.pdf) 
 <br>
 [Le rapport sécurité](https://github.com/celiaHassaine/admin2020/blob/master/Rapports/rapport%20securite%202020.pdf) 
 <br>
