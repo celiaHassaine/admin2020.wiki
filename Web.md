@@ -8,6 +8,10 @@ Tout les fichiers de configurations se trouvent dans le dossier _/etc/apache2_ e
 ## Configuration:
 Au niveau de la configuration, il faut éditer les fichiers dans le dossiers _/etc/apache2/sites-available_. Une fois les fichiers créés et édités, il faut faire en sorte que cette configuration soit prise en compte. En effet dans ce dossier, il n'y a que les configurations "disponibles" dirons-nous. Pour appliquer ces configurations, il faut effectuer la commande 
 > sudo a2ensite _nomDuFichier_.
+
+Il faut bien redémarrer le service par après avec la commande
+> sudo service apache2 restart
+
 ## Maintien:
 Au niveau du monitoring , nous pouvons superviser le serveur grâce à un mode mis à disposition par apache. Il faut activer le mode grâce à la commande
 > sudo a2enmod status
