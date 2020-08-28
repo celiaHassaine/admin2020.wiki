@@ -1,7 +1,10 @@
 # Service Mail
 
 ## Installation:
-@TODO commandes de type "Git clone" ou "Docker run", vraiment expliquer comment le lancer 
+Pour ce service, nous utiliserons une image Docker contenant beaucoup d'outils. Dans notre cas, on utilisera majoritairement Postfix et dovecot.
+
+**Attention**, tous les fichiers crées doivent être dans le même dossier. 
+ 
 ## Configuration:
 @TODO expliquer comment le configurer
 ## Maintien:
