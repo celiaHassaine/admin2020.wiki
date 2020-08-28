@@ -20,6 +20,7 @@ Ce mode va vous donner accès à diverses informations de votre serveur tel que 
 >  Deny from all
 >  Allow from .example.com
  </Location>
+
 ## S'assurer du bon fonctionnement:
 Pour s'assurer du bon fonctionnement d'un serveur web, La solution la plus simple et de le tester directement sur la page d'un navigateur web: s'assurer que les bonnes pages soient disponible et que surtout des pages soient disponible, s'assurer que le site est bien en https grâce au certificat SSL que nous avons utilisé.
 ## Troubleshooting:
