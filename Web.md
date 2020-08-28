@@ -24,7 +24,21 @@ Ce mode va vous donner accès à diverses informations de votre serveur tel que 
 ## S'assurer du bon fonctionnement:
 Pour s'assurer du bon fonctionnement d'un serveur web, La solution la plus simple et de le tester directement sur la page d'un navigateur web: s'assurer que les bonnes pages soient disponible et que surtout des pages soient disponible, s'assurer que le site est bien en https grâce au certificat SSL que nous avons utilisé.
 ## Troubleshooting:
-@TODO Ou trouver l'information de troubleshhosting en cas de probleme (logs, etc)
+Localiser les problèmes peut se faire grâce aux classiques commandes 
+> sudo service apache2 status
+
+ou 
+> sudo cat /var/log/syslog
+
+Nous pouvons également utiliser la commande suivante pour vérifier la configuration de notre serveur apache:
+> sudo apache2ctl configtest
+
+De plus, nous pouvons s'assurer que le port est bien ouvert sur notre machine grâce à la commande:
+> sudo sudo nc -z 111.111.111.111 80
+
+80 étant le port désiré et 111.111.111.111, l'adresse IP de notre machine.
+
+Il y a donc plusieurs aspect sur lequel il faut être attentif: la configuration, le port, s'assurer que le documentroot de la configuration pointe bien vers le bon fichier etc.
 ## Sécurité
 La sécurité peut être assurée par plusieurs processus:
 * Mettre le site en https grâce à certbot. L'installation se fait avec la commande 
