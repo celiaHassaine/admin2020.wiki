@@ -18,11 +18,18 @@ Pour vérifier le trafic sur notre DNS, un outil bien pratique à installer s'of
 
 permet de surveiller le traffic sur cette interface. Evidemment, une série d'options est disponible. Par exemple, l'option -l 2 permet de conserver 2 tables: une avec des noms de domains de premier niveau et une autre avec des noms de domaine de second niveau. La liste des options est bien longue donc je vous invite à consulter la [page manuel](https://linux.die.net/man/8/dnstop) de cet outil
 
-Pour ajouter un site, il suffit d’ajouter sa configuration dans /etc/apache2/sites-available et ensuite, dans ce fichier, exécuter la commande sudo a2ensite nomDuFichier. La suppression d’un site se fait au même endroit mais avec la commande sudo a2dissite nomDuFichier. 
+Pour ajouter un site, il suffit d’ajouter sa configuration dans /etc/apache2/sites-available et ensuite, dans ce fichier, exécuter la commande 
+> sudo a2ensite nomDuFichier 
 
-Ajouter une adresse IP dans les privilégiés de l’intranet, Il suffit d’ajouter l’adresse IP dans l’access list situé dans le fichier /etc/bind/named.conf.local.
+La suppression d’un site se fait au même endroit mais avec la commande 
+> sudo a2dissite nomDuFichier. 
 
-Le certificat SSL devrait se remettre à jour automatiquement mais si cela n’est pas le cas, la commande sudo certbot --apache crée un certificat et le met en application.
+Ajouter une adresse IP dans les privilégiés de l’intranet, Il suffit d’ajouter l’adresse IP dans l’access list situé dans le fichier _/etc/bind/named.conf.local_.
+
+Le certificat SSL devrait se remettre à jour automatiquement mais si cela n’est pas le cas, la commande 
+> sudo certbot --apache 
+
+crée un certificat et le met en application.
 
 ## S'assurer du bon fonctionnement:
 Pour s'assurer que la configuration est bien fonctionnel, un simple ping peut indiquer si le nom de domaine pointe sur la bonne adresse ip
