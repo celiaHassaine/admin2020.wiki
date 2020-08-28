@@ -18,12 +18,26 @@ Pour ce service, nous utiliserons une image Docker contenant beaucoup d'outils. 
 > Démarrer le serveur mail
 * docker-compose up -d mail
 
-Pour vérifier que le serveur mail, fonctionne
+Pour vérifier que le serveur mail fonctionne, la commande netstat -ntulp est utile. Il faut vérifier que les ports des services Imap, SMTP et pop3 sont sur écoute. 
 ## Configuration:
-@TODO expliquer comment le configurer
+La seule manière de configurer le serveur mail est de modifier le ficher .env et env-servermail. 
+* .env sert à configurer le docker.compose.yml
+* env-servermail sert à configurer les protocols, mécanismes anti-spams,etc....
+> Generate d'un clé DKIM:
+* sudo ./setup.sh config dkim. Mettre la clé se trouvant dans "/config/opendkim/keys/wt7.ephec-ti.be/mail.txt" dans les fichiers de zone du service dns. 
 ## Maintien:
-@TODO Expliquer comment le maintenir (ajout d'utilisteur, etc)
+Pour le maintien du serveur mail, celui-ci propose plusieurs commandes de gestions d'utilisateurs. Il est aussi possible d'utiliser un software de boîte de messagerie tel que Messagerie Thunderbird. 
+> Gestions des utilisateurs: 
+* Créer un utilisateur : sudo ./setup.sh email add <"user@domain"> [<"password">] 
+* Supprimer un utilisateur  : sudo ./setup.sh email del <"user@domain">
+* Lister les utilisateurs enregistrés = sudo ./setup.sh email list
 ## S'assurer du bon fonctionnement:
-@TODO Procédure de validation de monitoring, repris du rapport technique
+> Container docker running: 
+* docker ps 
+> Pour vérifier les ports sur écoute: 
+* netstat -ntulp 
 ## Troubleshooting:
-@TODO Ou trouver l'information de troubleshhosting en cas de probleme (logs, etc)
+> Pour les services Imap, pop3 et smtp, les messages de log et d'erreurs se trouvent dans:
+* /var/log/mail.log
+* /var/log/mail.err
+* /var/log/syslog
