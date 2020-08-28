@@ -1,7 +1,9 @@
 # Service VOIP
 
 ## Installation:
-@TODO commandes de type "Git clone" ou "Docker run", vraiment expliquer comment le lancer 
+Pour installer asterisk vous pouvez suivre ce [lien](https://computingforgeeks.com/how-to-install-asterisk-16-lts-on-ubuntu-debian-linux/)
+
+Pour lancer le serveur il suffit de faire un <code> git clone </code> de notre repo, et de mettre le directory voip.conf a /etc/asterisk (il faut aussi le rename) sur notre vps <br> Il faudra ensuite utiliser la commande <code> systemctl start asterisk </code> pour lancer le serveur 
 ## Configuration:
 Tous les fichiers de config de VoIP se trouvent dans **etc/asterisk** sur le vps
 
